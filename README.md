@@ -1,43 +1,45 @@
-# 角色命名：方法、工作表与案例分析
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="./README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="./README.ko.md">한국어</a>
+</p>
 
-这是一组面向小说、动画企划、游戏与科幻世界观创作的角色命名资料。它不以“寻找寓意好听的名字”为终点，而是把姓名放回角色命题、身份制度、人物关系与故事变化之中。
+# Naming characters · A method, worksheet, and case study
 
-## 文档
+These resources help writers and designers name characters for novels, animation, games, and science fiction. Explore how a name reflects a character’s central theme, social status, relationships, and changing role in the story.
 
-| 文档 | 内容 | 适合读者 |
+## Documents (in Chinese)
+
+| Document | Content | Suitable Audience |
 |---|---|---|
-| [角色取名方法与工作表](./角色取名方法与工作表.md) | 可独立使用的命名方法、流程、审核标准与工作表 | 正在设计角色、群像或世界观的创作者 |
-| [《可塑性记忆》人物命名分析](./可塑性记忆_人物命名分析.md) | 从姓名形式、词源、传统色与人格连续性分析作品案例 | 对命名研究或《可塑性记忆》感兴趣的读者 |
+| [Character Naming Methods and Worksheets](./角色取名方法与工作表.md) | Naming methods, processes, review criteria, and worksheets that can be used independently | Creators designing characters, ensemble casts, or fictional worlds |
+| [Character Naming Analysis for "Plastic Memories"](./可塑性记忆_人物命名分析.md) | Analyzing case studies based on name form, etymology, traditional colors, and personality continuity | Readers interested in naming research or "Plastic Memories" |
 
-建议先阅读案例分析，了解方法从何而来；如果只想直接为角色取名，也可以从工作表开始。
+Start with the case study to see how the method developed, or go straight to the worksheet to name a character.
 
-> **剧透提示**：《可塑性记忆》案例分析涉及角色寿命、人格重置及奥莉维亚／安迪相关剧情。
+> **Spoiler warning**: The "Plastic Memories" case analysis involves character lifespan, personality reset, and plot related to Olivia/Andy.
 
-## 核心思路
+## Core Approach
 
-1. 先写角色命题，再寻找名字。
-2. 先确定谁有姓氏、单名或编号，再设计具体词义。
-3. 一个名字重点承担一至两项叙事任务，不必解释角色的一切。
-4. 不知道隐藏词源时，名字也应当自然可用。
-5. 最好的第二层含义，通常在剧情结束后才完全显现。
+1. Define the character’s central theme before looking for a name.
+2. Decide who gets a surname, a single name, or a number before choosing what each name means.
+3. A name should primarily carry one or two narrative functions and does not need to explain everything about the character.
+4. When the hidden etymology is unknown, the name should still be naturally usable.
+5. The best secondary meaning typically becomes fully apparent only after the plot concludes.
 
-## 使用边界
+## Scope and attribution
 
-- 案例分析是非官方研究，与作品创作者、制作委员会及权利方无隶属、合作或授权关系。
-- 文中会区分可核对的事实、结合剧情作出的分析和无法确认的作者意图。
-- 作品名称、角色名称及相关权利归原权利人所有。
-- 资料链接用于核对姓名写法、词源与传统色来源；引用时请回到相应文档查看上下文。
+- Case analyses are non-official research and have no affiliation, cooperation, or authorization relationship with the creators of the work, the production committee, or the rights holders.
+- The text will distinguish verifiable facts, analyses drawn in connection with the plot, and author intentions that cannot be confirmed.
+- The titles of works, character names, and related rights belong to the original rights holders.
+- Data links are used to verify name spellings, etymologies, and traditional color sources; when citing, please refer back to the respective document to view the context.
 
-## 创作与工具说明
+## Authorship and tools
 
-本文由作者主导构思、修订与定稿，生成式 AI 协助资料整理、结构梳理与文字起草。
+This article was conceived, revised, and finalized under the author's leadership, with generative AI assisting with data organization, outlining, and text drafting.
 
-## 许可
+## License
 
-本文原创分析部分采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可。
+The original analysis section of this article uses the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) license.
 
-《可塑性记忆》的作品名称、角色名称及其他原作相关内容，
-其权利归相应权利人所有。本许可仅适用于本文作者原创的分析、
-编排与方法论内容。
+The title of the work "Plastic Memories," character names, and other original content from the source material are the property of the respective rights holders. This license applies exclusively to the original analysis, arrangement, and methodological content by the author of this text.
 
-完整许可说明见 [LICENSE](./LICENSE)。
+For the complete license description, see [LICENSE](./LICENSE).
